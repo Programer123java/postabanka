@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.e-postbank.bg	TRUE	/	FALSE	1999999999	visid_incap_3029768	XqXfirN/RmqnNcYsMIk9ubDcjWkAAAAAQUIPAAAAAABeRRvzpdbGQAehyb1TZjlN
+.e-postbank.bg	TRUE	/	FALSE	1999999999	incap_ses_1855_3029768	qO2ZRm2cABZRnhRMWEm+GbDcjWkAAAAACSk+hnJyYU2k4GBqexScvw==
+
